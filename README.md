@@ -1,3 +1,11 @@
+# My implementation of the Emulator for the Synacor Challenge
+
+I found this repository and decided to try the challenge. In main.py you can find my code. You can try playing the challenge if you want.
+
+
+Original README (I cloned the repo, it originally had the challenge file and the spec originally):
+
+
 # Synacor Challenge
 
 This repository holds my copy of the architecture specification and challenge
